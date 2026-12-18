@@ -12,6 +12,7 @@ const app = express();
 app.use(cors({
   origin: [
     'https://ballet-frontend.vercel.app',
+    'https://ballet-essentiel-tn.vercel.app/',  
     'http://localhost:4200'
   ],
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
