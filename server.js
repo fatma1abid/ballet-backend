@@ -12,12 +12,13 @@ const app = express();
 app.use(cors({
   origin: [
     'https://ballet-frontend.vercel.app',
-    'https://ballet-essentiel-tn.vercel.app/',  
+    'https://ballet-essentiel-tn.vercel.app', // ✅ Sans le "/" à la fin !
     'http://localhost:4200'
   ],
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
   credentials: true
 }));
+
 app.use(express.json());
 
 // Configuration de Cloudinary avec les variables du fichier .env
