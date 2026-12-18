@@ -9,7 +9,14 @@ const { CloudinaryStorage } = require('multer-storage-cloudinary');
 const app = express();
 
 // Autorise localhost en développement et ton futur site Vercel en production
-app.use(cors());
+app.use(cors({
+  origin: [
+    'https://ballet-frontend.vercel.app',
+    'http://localhost:4200'
+  ],
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  credentials: true
+}));
 app.use(express.json());
 
 // Configuration de Cloudinary avec les variables du fichier .env
